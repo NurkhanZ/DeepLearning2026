@@ -1,5 +1,6 @@
 misc/
-data/
+data/train/
+data/val
 runs/
 *.pt
 !weights/best.pt
