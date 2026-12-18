@@ -1,0 +1,86 @@
+[
+  {
+    "image": "IMG_20250728_170308.jpg",
+    "is_neg": false,
+    "missed": 39,
+    "fp": 7,
+    "wrong_cls": 1
+  },
+  {
+    "image": "IMG_20250723_181541.jpg",
+    "is_neg": false,
+    "missed": 6,
+    "fp": 3,
+    "wrong_cls": 1
+  },
+  {
+    "image": "IMG_20250723_180530.jpg",
+    "is_neg": false,
+    "missed": 2,
+    "fp": 0,
+    "wrong_cls": 1
+  },
+  {
+    "image": "IMG_20250728_164420.jpg",
+    "is_neg": false,
+    "missed": 0,
+    "fp": 2,
+    "wrong_cls": 1
+  },
+  {
+    "image": "IMG_20250728_145937.jpg",
+    "is_neg": true,
+    "missed": 0,
+    "fp": 2,
+    "wrong_cls": 0
+  },
+  {
+    "image": "neg_5.jpg",
+    "is_neg": true,
+    "missed": 0,
+    "fp": 2,
+    "wrong_cls": 0
+  },
+  {
+    "image": "IMG_20250724_181732.jpg",
+    "is_neg": true,
+    "missed": 0,
+    "fp": 1,
+    "wrong_cls": 0
+  },
+  {
+    "image": "IMG_20250728_163558.jpg",
+    "is_neg": true,
+    "missed": 0,
+    "fp": 1,
+    "wrong_cls": 0
+  },
+  {
+    "image": "IMG_20250728_175038.jpg",
+    "is_neg": false,
+    "missed": 60,
+    "fp": 0,
+    "wrong_cls": 0
+  },
+  {
+    "image": "IMG_20250728_151142.jpg",
+    "is_neg": false,
+    "missed": 11,
+    "fp": 0,
+    "wrong_cls": 0
+  },
+  {
+    "image": "IMG_20250728_151402.jpg",
+    "is_neg": false,
+    "missed": 11,
+    "fp": 0,
+    "wrong_cls": 0
+  },
+  {
+    "image": "IMG_20250728_171307.jpg",
+    "is_neg": false,
+    "missed": 7,
+    "fp": 1,
+    "wrong_cls": 0
+  }
+]
